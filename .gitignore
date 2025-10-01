@@ -1,7 +1,26 @@
+# Python
 __pycache__/
-*.pyc
-*.log
-.env
+*.py[cod]
 .venv/
+venv/
+*.log
 logs/
+
+# Secrets & sessions
+*.env
+*.session
+**/cookies/*.json
+
+# Data & artifacts
 data/raw/
+data/tmp/
+**/data/raw/
+**/data/tmp/
+**/data/processed/
+screenshots/
+reports/
+*.jsonl
+
+# OS/IDE
+.DS_Store
+.vscode/
