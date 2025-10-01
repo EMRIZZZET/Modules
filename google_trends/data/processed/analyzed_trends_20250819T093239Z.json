@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-08-19T09:32:39.647728",
+  "geo": "TR",
+  "timeframe": "today 3-m",
+  "scores": {
+    "bitcoin": {
+      "metrics": {
+        "growth": 185.71428571428612,
+        "momentum": 26.59340659340646,
+        "peak_proximity": 5100.0,
+        "stability": -2943.2222222222217
+      },
+      "score": 100.0,
+      "last_value": 51
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2025-09-17T13:20:27.309978+00:00",
+  "score": 24.95,
+  "intensity": 0.32,
+  "momentum": 61.88,
+  "ratio": 0.003241,
+  "baseline_ratio": 0.003054,
+  "z": 0.306,
+  "window": 14,
+  "counts": {
+    "btc": 2,
+    "total": 617
+  }
+}

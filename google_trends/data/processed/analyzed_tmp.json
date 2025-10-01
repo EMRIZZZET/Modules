@@ -1,0 +1,67 @@
+{
+  "timestamp": "2025-09-18T16:03:02.367111",
+  "geo": "TR",
+  "timeframe": "today 3-m",
+  "scores": {
+    "bitcoin": {
+      "metrics": {
+        "growth": 0.0,
+        "momentum": 61.073825503355565,
+        "peak_proximity": 27.83536585365854,
+        "stability": 78.07156223785249
+      },
+      "score": 35.59995515741625,
+      "last_value": 47
+    },
+    "btc": {
+      "metrics": {
+        "growth": 67.3076923076923,
+        "momentum": 86.24161073825482,
+        "peak_proximity": 35.30166880616174,
+        "stability": 73.16093437439505
+      },
+      "score": 67.46464944656036,
+      "last_value": 47
+    },
+    "binance": {
+      "metrics": {
+        "growth": 46.15384615384608,
+        "momentum": 73.82550335570454,
+        "peak_proximity": 100.0,
+        "stability": 98.94011744208557
+      },
+      "score": 73.14251477687033,
+      "last_value": 39
+    },
+    "ethereum": {
+      "metrics": {
+        "growth": 26.923076923076923,
+        "momentum": 0.0,
+        "peak_proximity": 0.0,
+        "stability": 93.05510744014971
+      },
+      "score": 23.381343039099377,
+      "last_value": 17
+    },
+    "eth": {
+      "metrics": {
+        "growth": 82.69230769230774,
+        "momentum": 71.47651006711388,
+        "peak_proximity": 18.78048780487805,
+        "stability": 0.0
+      },
+      "score": 54.141358273417474,
+      "last_value": 44
+    },
+    "dogecoin": {
+      "metrics": {
+        "growth": 100.0,
+        "momentum": 100.0,
+        "peak_proximity": 67.07317073170732,
+        "stability": 100.0
+      },
+      "score": 93.41463414634147,
+      "last_value": 21
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-08-19T09:32:39.647728",
+  "geo": "TR",
+  "summary": {
+    "count": 1,
+    "top5": [
+      [
+        "bitcoin",
+        100.0
+      ]
+    ]
+  },
+  "scores": {
+    "bitcoin": 100.0
+  }
+}

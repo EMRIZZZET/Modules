@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "file": "data/processed/tweets_mobile_20250917_123242__scored_20250917_123243.jsonl",
+  "observations": 140,
+  "used": 11,
+  "score": 77.65,
+  "stance": "bullish",
+  "uncertainty_se": 0.0886,
+  "half_life_hours": 48.0,
+  "now_utc": "2025-09-17T12:36:34.202956+00:00",
+  "influencer_breakdown": [
+    {
+      "handle": "@bitcoinmagazine",
+      "weight": 6.5896,
+      "score": 78.67
+    },
+    {
+      "handle": "@cryptomichnl",
+      "weight": 0.5124,
+      "score": 64.57
+    }
+  ],
+  "weights_sum": 7.102,
+  "params": {
+    "tag_weights": {
+      "news": 1.0,
+      "macro": 0.95,
+      "analysis": 0.85,
+      "alpha": 0.85,
+      "onchain": 0.85,
+      "education": 0.7,
+      "meme": 0.35,
+      "shill": 0.25,
+      "giveaway": 0.2,
+      "rumor": 0.4
+    },
+    "btc_weight_if_missing": 0.6,
+    "min_weight_threshold": 0.05
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://www.investing.com/crypto/bitcoin/technical",
+  "fetched_at": "2025-09-17T13:18:10.347789+00:00",
+  "moving_averages": {
+    "buy": 1,
+    "sell": 1,
+    "summary": "Strong Sell"
+  },
+  "summary": "Strong Sell",
+  "technical_indicators": {
+    "buy": 1,
+    "sell": 1,
+    "summary": "Strong Sell"
+  },
+  "timeframes": {
+    "1 Min": "Strong Sell",
+    "15 Minutes": "Strong Sell",
+    "30 Min": "Strong Sell",
+    "5 Hours": "Strong Sell",
+    "5 Min": "Strong Sell",
+    "Daily": "Strong Sell",
+    "Hourly": "Strong Sell",
+    "Monthly": "Strong Sell",
+    "Weekly": "Strong Sell"
+  }
+}

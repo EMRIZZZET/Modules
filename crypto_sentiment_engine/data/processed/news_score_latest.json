@@ -1,0 +1,30 @@
+{
+  "timestamp": "2025-09-17T11:06:03.504917+00:00",
+  "news_score": 82.03,
+  "by_source": {
+    "news": 1.4435,
+    "analysis": 0.3588,
+    "chat": 0.0192,
+    "tv_idea": 0.5991
+  },
+  "meta": {
+    "n_items": 31,
+    "weights": {
+      "source": {
+        "news": 1.0,
+        "analysis": 0.9,
+        "technical": 0.6,
+        "tv_idea": 0.7,
+        "chat": 0.4
+      },
+      "tau_hours": {
+        "news": 72.0,
+        "analysis": 96.0,
+        "technical": 120.0,
+        "tv_idea": 72.0,
+        "chat": 24.0
+      }
+    },
+    "notes": "50 nötr; >50 pozitif baskın; <50 negatif baskın"
+  }
+}

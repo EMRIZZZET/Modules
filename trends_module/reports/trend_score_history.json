@@ -1,0 +1,715 @@
+[
+  {
+    "timestamp_utc": "2025-08-18T14:12:46.638437+00:00",
+    "trend_score": 0.0,
+    "ratio": 0.0,
+    "total_hashtags": 744,
+    "crypto_hashtags": 0,
+    "top_crypto_hashtags": [],
+    "paths": {
+      "raw": "data/raw/trends_20250818_135227.json",
+      "merged": "data/processed/merged_20250818_135227.json",
+      "labels": "data/processed/llm_labels_20250818_135227.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ]
+    },
+    "delta": {
+      "h24": 0.0,
+      "d7": 0.0
+    }
+  },
+  {
+    "timestamp_utc": "2025-08-19T07:30:46.279705+00:00",
+    "trend_score": 0.43,
+    "ratio": 0.0043,
+    "total_hashtags": 645,
+    "crypto_count_all": 7,
+    "crypto_count_weighted": 7,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#giftnifty",
+        "weight": 0.258,
+        "locales": 1
+      },
+      {
+        "tag": "#btchina",
+        "weight": 0.2515,
+        "locales": 1
+      },
+      {
+        "tag": "#pintuweb3",
+        "weight": 0.2344,
+        "locales": 1
+      },
+      {
+        "tag": "#allinonecryptoapp",
+        "weight": 0.22,
+        "locales": 1
+      },
+      {
+        "tag": "#iota",
+        "weight": 0.2116,
+        "locales": 1
+      },
+      {
+        "tag": "#halukleventnigellacoin",
+        "weight": 0.1529,
+        "locales": 1
+      },
+      {
+        "tag": "#gemini_nt",
+        "weight": 0.1481,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250819_073001.json",
+      "merged": "data/processed/merged_20250819_073001.json",
+      "labels": "data/processed/llm_labels_20250819_073001.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ]
+    },
+    "delta": {
+      "h24": 0.43,
+      "d7": 0.43
+    }
+  },
+  {
+    "timestamp_utc": "2025-08-19T07:57:34.735350+00:00",
+    "trend_score": 0.07,
+    "ratio": 0.0007,
+    "total_hashtags": 641,
+    "btc_count_all": 1,
+    "btc_count_weighted": 1,
+    "top_btc_hashtags": [
+      {
+        "tag": "#btchina",
+        "weight": 0.2515,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 1,
+    "crypto_count_weighted": 1,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#btchina",
+        "weight": 0.2515,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250819_075650.json",
+      "merged": "data/processed/merged_20250819_075650.json",
+      "labels": "data/processed/llm_labels_20250819_075650.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": 0.07,
+      "d7": 0.07
+    }
+  },
+  {
+    "timestamp_utc": "2025-09-17T09:57:49.775519+00:00",
+    "trend_score": 0.32,
+    "ratio": 0.0032,
+    "total_hashtags": 600,
+    "btc_count_all": 2,
+    "btc_count_weighted": 2,
+    "top_btc_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 2,
+    "crypto_count_weighted": 2,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250917_095707.json",
+      "merged": "data/processed/merged_20250917_095707.json",
+      "labels": "data/processed/llm_labels_20250917_095707.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": 0.25,
+      "d7": 0.25
+    }
+  },
+  {
+    "timestamp_utc": "2025-09-17T10:51:13.694702+00:00",
+    "trend_score": 0.32,
+    "ratio": 0.0032,
+    "total_hashtags": 600,
+    "btc_count_all": 2,
+    "btc_count_weighted": 2,
+    "top_btc_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 2,
+    "crypto_count_weighted": 2,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250917_105035.json",
+      "merged": "data/processed/merged_20250917_105035.json",
+      "labels": "data/processed/llm_labels_20250917_105035.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": 0.0,
+      "d7": 0.0
+    }
+  },
+  {
+    "timestamp_utc": "2025-09-17T11:06:41.961705+00:00",
+    "trend_score": 0.32,
+    "ratio": 0.0032,
+    "total_hashtags": 600,
+    "btc_count_all": 2,
+    "btc_count_weighted": 2,
+    "top_btc_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 2,
+    "crypto_count_weighted": 2,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250917_110603.json",
+      "merged": "data/processed/merged_20250917_110603.json",
+      "labels": "data/processed/llm_labels_20250917_110603.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": 0.0,
+      "d7": 0.0
+    }
+  },
+  {
+    "timestamp_utc": "2025-09-17T11:19:27.174377+00:00",
+    "trend_score": 0.32,
+    "ratio": 0.0032,
+    "total_hashtags": 600,
+    "btc_count_all": 2,
+    "btc_count_weighted": 2,
+    "top_btc_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 2,
+    "crypto_count_weighted": 2,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250917_111848.json",
+      "merged": "data/processed/merged_20250917_111848.json",
+      "labels": "data/processed/llm_labels_20250917_111848.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": 0.0,
+      "d7": 0.0
+    }
+  },
+  {
+    "timestamp_utc": "2025-09-17T12:00:05.590640+00:00",
+    "trend_score": 0.32,
+    "ratio": 0.0032,
+    "total_hashtags": 615,
+    "btc_count_all": 2,
+    "btc_count_weighted": 2,
+    "top_btc_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 2,
+    "crypto_count_weighted": 2,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250917_115927.json",
+      "merged": "data/processed/merged_20250917_115927.json",
+      "labels": "data/processed/llm_labels_20250917_115927.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": 0.0,
+      "d7": 0.0
+    }
+  },
+  {
+    "timestamp_utc": "2025-09-17T12:40:14.139406+00:00",
+    "trend_score": 0.31,
+    "ratio": 0.0031,
+    "total_hashtags": 618,
+    "btc_count_all": 2,
+    "btc_count_weighted": 2,
+    "top_btc_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 2,
+    "crypto_count_weighted": 2,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250917_123936.json",
+      "merged": "data/processed/merged_20250917_123936.json",
+      "labels": "data/processed/llm_labels_20250917_123936.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": -0.01,
+      "d7": -0.01
+    }
+  },
+  {
+    "timestamp_utc": "2025-09-17T13:20:27.310371+00:00",
+    "trend_score": 0.31,
+    "ratio": 0.0031,
+    "total_hashtags": 617,
+    "btc_count_all": 2,
+    "btc_count_weighted": 2,
+    "top_btc_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "crypto_count_all": 2,
+    "crypto_count_weighted": 2,
+    "top_crypto_hashtags": [
+      {
+        "tag": "#bitcoin",
+        "weight": 0.8758,
+        "locales": 1
+      },
+      {
+        "tag": "#btcim",
+        "weight": 0.1824,
+        "locales": 1
+      }
+    ],
+    "paths": {
+      "raw": "data/raw/trends_20250917_131950.json",
+      "merged": "data/processed/merged_20250917_131950.json",
+      "labels": "data/processed/llm_labels_20250917_131950.json"
+    },
+    "params": {
+      "min_confidence": 0.0,
+      "top_n": 20,
+      "locales": [
+        "WW",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "germany",
+        "france",
+        "italy",
+        "spain",
+        "netherlands",
+        "japan",
+        "south-korea",
+        "turkey",
+        "india",
+        "indonesia",
+        "brazil",
+        "argentina",
+        "mexico",
+        "nigeria",
+        "australia",
+        "philippines",
+        "south-africa",
+        "russia",
+        "uae",
+        "china"
+      ],
+      "mode": "btc-only"
+    },
+    "delta": {
+      "h24": -0.01,
+      "d7": -0.01
+    }
+  }
+]

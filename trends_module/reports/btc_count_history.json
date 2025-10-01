@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp_utc": "2025-08-19T07:57:34.733717+00:00",
+    "total_hashtags": 641,
+    "btc_count": 1,
+    "ratio": 0.00156
+  },
+  {
+    "timestamp_utc": "2025-09-17T09:57:49.773940+00:00",
+    "total_hashtags": 600,
+    "btc_count": 2,
+    "ratio": 0.003333
+  },
+  {
+    "timestamp_utc": "2025-09-17T10:51:13.692962+00:00",
+    "total_hashtags": 600,
+    "btc_count": 2,
+    "ratio": 0.003333
+  },
+  {
+    "timestamp_utc": "2025-09-17T11:06:41.959920+00:00",
+    "total_hashtags": 600,
+    "btc_count": 2,
+    "ratio": 0.003333
+  },
+  {
+    "timestamp_utc": "2025-09-17T11:19:27.172683+00:00",
+    "total_hashtags": 600,
+    "btc_count": 2,
+    "ratio": 0.003333
+  },
+  {
+    "timestamp_utc": "2025-09-17T12:00:05.588788+00:00",
+    "total_hashtags": 615,
+    "btc_count": 2,
+    "ratio": 0.003252
+  },
+  {
+    "timestamp_utc": "2025-09-17T12:40:14.137614+00:00",
+    "total_hashtags": 618,
+    "btc_count": 2,
+    "ratio": 0.003236
+  },
+  {
+    "timestamp_utc": "2025-09-17T13:20:27.308923+00:00",
+    "total_hashtags": 617,
+    "btc_count": 2,
+    "ratio": 0.003241
+  }
+]
